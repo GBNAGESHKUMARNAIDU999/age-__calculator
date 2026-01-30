@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Chronos | Advanced Age & Life Metrics</title>
+    <meta name="description" content="A premium, glassmorphic age calculator providing precise life metrics and countdowns.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="glass-card">
+            <h1>Age Chronos</h1>
+            <p class="subtitle">Discover the precision of your journey.</p>
+        </header>
+
+        <section class="calculator glass-card">
+            <div class="input-group">
+                <label for="birthdate">Select Your Birth Date</label>
+                <div class="input-wrapper">
+                    <input type="date" id="birthdate" required>
+                    <button id="calculate-btn">Calculate</button>
+                </div>
+            </div>
+        </section>
+
+        <div id="results-container" class="hidden">
+            <section class="main-age glass-card">
+                <div class="age-display">
+                    <div class="age-block">
+                        <span id="years" class="number">0</span>
+                        <span class="label">Years</span>
+                    </div>
+                    <div class="age-block">
+                        <span id="months" class="number">0</span>
+                        <span class="label">Months</span>
+                    </div>
+                    <div class="age-block">
+                        <span id="days" class="number">0</span>
+                        <span class="label">Days</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="metrics-grid">
+                <div class="metric-card glass-card">
+                    <h3>Living Seconds</h3>
+                    <p id="total-seconds">0</p>
+                </div>
+                <div class="metric-card glass-card">
+                    <h3>Next Birthday</h3>
+                    <p id="countdown">Calculating...</p>
+                </div>
+            </section>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2026 Age Chronos. Crafted for Excellence.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
